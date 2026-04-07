@@ -1,0 +1,26 @@
+identity:
+  name: "dify-plugins-aicub-aigc"
+  author: "snow4aa825"
+  label:
+    en_US: "dify-plugins-aicub-aigc"
+    zh_Hans: "dify-plugins-aicub-aigc"
+description:
+  human:
+    en_US: "AIGC"
+    zh_Hans: "AIGC"
+  llm: "AIGC"
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: Query string
+      zh_Hans: 查询语句
+    human_description:
+      en_US: "AIGC"
+      zh_Hans: "AIGC"
+    llm_description: "AIGC"
+    form: llm
+extra:
+  python:
+    source: tools/dify-plugins-aicub-aigc.py
